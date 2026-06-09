@@ -1,0 +1,9 @@
+﻿target/
+*.class
+*.jar
+.env
+.idea/
+.vscode/
+.DS_Store
+
+*.pdf
